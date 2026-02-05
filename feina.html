@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feina - Contacte | Oscar Web Dev</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .contact-section {
+            padding: 60px 0;
+            background: var(--bg-light);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        
+        .contact-info-box {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .contact-info-box h3 {
+            font-size: 28px;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: var(--bg-light);
+            border-radius: 8px;
+        }
+        
+        .contact-item-icon {
+            font-size: 32px;
+            flex-shrink: 0;
+        }
+        
+        .contact-item-content h4 {
+            color: var(--text-dark);
+            margin-bottom: 5px;
+        }
+        
+        .contact-item-content p {
+            color: var(--text-light);
+            margin: 0;
+        }
+        
+        .contact-item-content a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        
+        .contact-form-box {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .contact-form-box h3 {
+            font-size: 28px;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+        
+        .form-subtitle {
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            font-size: 15px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        
+        textarea {
+            resize: vertical;
+        }
+        
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌐 Oscar Web Dev</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="inici.html">Inici</a></li>
+                    <li><a href="sobre-mi.html">Sobre Mi</a></li>
+                    <li><a href="productes.html">Productes</a></li>
+                    <li><a href="feina.html" class="active">Feina</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <a href="javascript:void(0)" onclick="showCartMessage()">🛒</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <h2>Contacte i Feina</h2>
+            <p>Busques un desenvolupador web? Estic aquí per ajudar-te!</p>
+        </div>
+    </section>
+
+    <!-- Contenido -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Información de contacto -->
+                <div class="contact-info-box">
+                    <h3>📞 Informació de Contacte</h3>
+                    <p style="color: var(--text-light); margin-bottom: 30px;">
+                        Estic disponible per a projectes nous i col·laboracions. 
+                        No dubtis en contactar-me!
+                    </p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:oscar.vlobo@gmail.com">oscar.vlobo@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📱</div>
+                        <div class="contact-item-content">
+                            <h4>Telèfon / WhatsApp</h4>
+                            <p><a href="tel:+34622936687">+34 622 936 687</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-content">
+                            <h4>Ubicació</h4>
+                            <p>Catalunya, Espanya</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">⏰</div>
+                        <div class="contact-item-content">
+                            <h4>Horari de resposta</h4>
+                            <p>Normalment respondré en menys de 24 hores</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="contact-form-box">
+                    <h3>✉️ Envia'm un missatge</h3>
+                    <p class="form-subtitle">
+                        Omple el formulari i et respondré el més aviat possible
+                    </p>
+                    
+                    <form id="contact-form" action="mailto:oscar.vlobo@gmail.com" method="post" enctype="text/plain">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input 
+                                    type="text" 
+                                    name="nom"
+                                    placeholder="El teu nom *" 
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <input 
+                                    type="email" 
+                                    name="email"
+                                    placeholder="El teu email *" 
+                                    required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input 
+                                type="text" 
+                                name="assumpte"
+                                placeholder="Assumpte">
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea 
+                                name="missatge"
+                                rows="6" 
+                                placeholder="El teu missatge *" 
+                                required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            Enviar Missatge
+                        </button>
+                    </form>
+                    
+                    <p style="font-size: 13px; color: var(--text-light); margin-top: 15px;">
+                        * Camps obligatoris
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Sección adicional -->
+            <div class="contact-info-box" style="margin-top: 40px; text-align: center;">
+                <h3>💼 Per què contractar-me?</h3>
+                <div class="info-grid" style="margin-top: 30px;">
+                    <div class="info-card">
+                        <div class="icon">⚡</div>
+                        <h3>Rapidesa</h3>
+                        <p>Lliurament en els terminis acordats sense excepcions</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">💎</div>
+                        <h3>Qualitat</h3>
+                        <p>Codi net, disseny modern i professional</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">🤝</div>
+                        <h3>Comunicació</h3>
+                        <p>Resposta ràpida, transparent i honesta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Oscar Web Dev. Tots els drets reservats.</p>
+            <p>📧 oscar.vlobo@gmail.com | 📱 622 936 687</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

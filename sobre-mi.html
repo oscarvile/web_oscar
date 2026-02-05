@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mi - Oscar Web Dev</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .about-content {
+            padding: 60px 0;
+            background: var(--white);
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            align-items: start;
+        }
+        
+        .profile-card {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+        }
+        
+        .profile-card h3 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        
+        .profile-card p {
+            color: var(--text-light);
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            margin-top: 20px;
+            text-align: left;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            margin-bottom: 8px;
+            background: var(--white);
+            border-radius: 6px;
+        }
+        
+        .about-details h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        
+        .about-details p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: var(--text-dark);
+        }
+        
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 30px 0;
+        }
+        
+        .skill-item {
+            background: var(--bg-light);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 500;
+            transition: transform 0.3s;
+        }
+        
+        .skill-item:hover {
+            transform: translateY(-5px);
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+        }
+        
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .profile-card {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🌐 Oscar Web Dev</h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="inici.html">Inici</a></li>
+                    <li><a href="sobre-mi.html" class="active">Sobre Mi</a></li>
+                    <li><a href="productes.html">Productes</a></li>
+                    <li><a href="feina.html">Feina</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <a href="javascript:void(0)" onclick="showCartMessage()">🛒</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h2>Sobre Mi</h2>
+            <p>Desenvolupador web apassionat per crear solucions digitals</p>
+        </div>
+    </section>
+
+    <!-- Contenido -->
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Tarjeta de perfil -->
+                <div class="profile-card">
+                    <div class="profile-image">
+                        👨‍💻
+                    </div>
+                    <h3>Oscar</h3>
+                    <p>Desenvolupador Web</p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            📧 oscar.vlobo@gmail.com
+                        </div>
+                        <div class="contact-item">
+                            📱 622 936 687
+                        </div>
+                        <div class="contact-item">
+                            📍 Catalunya, Espanya
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detalles -->
+                <div class="about-details">
+                    <h3>🎯 Qui sóc?</h3>
+                    <p>
+                        Hola! Sóc Oscar, un desenvolupador web amb passió per crear 
+                        pàgines web modernes i funcionals. M'especialitzo en crear solucions 
+                        digitals que ajuden a les empreses i persones a tenir presència online 
+                        professional i efectiva.
+                    </p>
+                    
+                    <h3>💼 La Meva Experiència</h3>
+                    <p>
+                        Com a desenvolupador web, he treballat en diversos projectes que van des 
+                        de pàgines corporatives fins a plataformes més complexes. La meva prioritat 
+                        és sempre oferir un servei de qualitat, amb codi net, disseny modern i 
+                        resultats que superin les expectatives dels meus clients.
+                    </p>
+                    
+                    <h3>🛠️ Habilitats Tècniques</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">HTML5</div>
+                        <div class="skill-item">CSS3</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">Responsive Design</div>
+                        <div class="skill-item">Bases de Dades</div>
+                        <div class="skill-item">Git & GitHub</div>
+                    </div>
+                    
+                    <h3>🎨 El Meu Enfocament</h3>
+                    <p>
+                        Crec fermament en la importància de l'experiència d'usuari i el disseny 
+                        intuïtiu. Cada projecte és únic i mereix una atenció personalitzada. 
+                        Treballo de manera col·laborativa amb els meus clients per assegurar-me 
+                        que el resultat final reflecteix perfectament la seva visió i necessitats.
+                    </p>
+                    
+                    <h3>🚀 Què puc fer per tu?</h3>
+                    <p>
+                        Ofereixo diferents paquets de desenvolupament web adaptats a diferents 
+                        necessitats i pressupostos. Des de webs senzilles per a particulars fins a 
+                        solucions més completes per a empreses. Tots els meus projectes inclouen 
+                        disseny responsive, optimització per a cercadors i suport post-lliurament.
+                    </p>
+                    
+                    <p>
+                        Si estàs buscant algú que pugui ajudar-te a crear o millorar la teva 
+                        presència online, estaria encantat de parlar amb tu sobre el teu projecte!
+                    </p>
+                    
+                    <div style="margin-top: 40px; text-align: center;">
+                        <a href="feina.html" class="btn btn-primary btn-large">Contacta'm</a>
+                        <a href="productes.html" class="btn btn-outline btn-large" style="margin-left: 15px;">Veure Serveis</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Oscar Web Dev. Tots els drets reservats.</p>
+            <p>📧 oscar.vlobo@gmail.com | 📱 622 936 687</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
